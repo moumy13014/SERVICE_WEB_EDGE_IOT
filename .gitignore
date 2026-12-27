@@ -1,0 +1,8 @@
+.env
+*.key
+__pycache__/
+venv/
+.venv/
+ServiceWeb/
+node_modules/
+target/
